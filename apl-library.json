@@ -1,0 +1,20 @@
+{
+  "name": "markitdown",
+  "package": "markitdown",
+  "version": "1.0.0",
+  "title": "مكتبة markitdown — مكتبة markitdown للغة APL للغة APL",
+  "description": "مكتبة markitdown للغة APL. كلمات عربية للغة APL تلف حزمة markitdown.",
+  "entry": "markitdown_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "markitdown"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "markitdown"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-markitdown"
+}
