@@ -3,7 +3,7 @@
  "package": "markitdown",
  "version": "1.0.0",
  "title": "مكتبة markitdown للغة APL",
- "description": "مكتبة markitdown للغة APL. كلمات عربية للغة APL تلف حزمة markitdown.",
+ "description": "تحويل ملفات متعددة الصيغ إلى Markdown بأسماء عربية: مستندات Word ومعادلاتها.",
  "entry": "markitdown_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
